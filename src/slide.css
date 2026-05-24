@@ -1,0 +1,27 @@
+.slick-slider{
+    width: 100%;
+    height: 90vh;
+}
+.slick-prev{
+    left: 0;
+    z-index: 1;
+    color: #fff;
+    font-size: 2rem;
+    background-color: #000;
+    border-radius: 50%;
+    padding: 10px;
+}
+.slick-prev{
+    right: 0;
+    z-index: 1;
+    color: #fff;
+    font-size: 2rem;
+    background-color: #000;
+    border-radius: 50%;
+    padding: 10px;
+}
+#a{
+    width: 100%;
+    height: 80vh;
+}
+ 

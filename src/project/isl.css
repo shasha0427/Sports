@@ -1,0 +1,74 @@
+.isl {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .isl-title h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2c3e50;
+  }
+  
+  .isl-title p {
+    font-size: 1.2rem;
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+  .isl-history,
+  .isl-rules,
+  .isl-teams,
+  .isl-popularity {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .isl-history:hover,
+  .isl-rules:hover,
+  .isl-teams:hover,
+  .isl-popularity:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .isl-history h2,
+  .isl-rules h2,
+  .isl-teams h2,
+  .isl-popularity h2 {
+    font-size: 1.8rem;
+    color: #1a73e8;
+    margin-bottom: 15px;
+  }
+  
+  .isl-history p,
+  .isl-teams p,
+  .isl-popularity p,
+  .isl-rules ul {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .isl-rules ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  
+  .isl-rules li {
+    margin-bottom: 10px;
+  }
+  
+  .isl-teams ul {
+    list-style-type: none;
+    padding-left: 20px
+  }  

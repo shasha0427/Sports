@@ -1,0 +1,165 @@
+.header{
+    width: 100%;
+    height: 100px;
+    background-color: #0f1c2e;
+    backdrop-filter: blur(10px);
+    display: flex;
+   align-items: center;
+   position: relative;
+   /* position: sticky; */
+   top: 0;
+    z-index: 2;
+    
+}
+#logo-bdr{
+    width: 200px;
+    height: 85px;
+    
+    border-right:1px solid white;
+    margin-top: 7px;
+    
+    
+ 
+    
+}
+ 
+#logo{
+    width: 80px;
+    height: 80px;
+    margin-left: 100px;
+    margin-top: 2px;
+    border-radius: 50%;
+    
+     
+}
+#emblem{
+    width: 80px;
+    height: 80px;
+    margin-left: 20px;
+    margin-top: 10px;
+    
+     
+}
+#kh{
+    margin-left: 21%;
+    font-size: 60px;
+    font-family:Sitka Display;
+    color: green;
+}
+#in{
+    margin-left: 10px;
+    font-size: 60px;
+    font-family:Sitka Display;
+    color: rgb(255, 132, 0);
+}
+#yg{
+    font-family:Sitka Display;
+    margin-top: 3.8%;
+    color: white;
+    
+}
+.fa-solid{
+    margin-left: 22%;
+    font-size: 30px; 
+    cursor: pointer;
+    display: none;
+}
+#login{
+    padding:  5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family:Sitka Display;
+}
+#login:hover{
+    background-color: rgb(255, 132, 0);
+    color: white;
+}
+.animated-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 10px 26px;
+    border: 4px solid;
+    border-color: transparent;
+    font-size: 8px;
+    /* background-color: ; */
+    border-radius: 100px;
+    font-weight: 600;
+    color: #1f387e;
+    box-shadow: 0 0 0 2px #ffffff;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    left: 350px;
+  }
+  
+  .animated-button svg {
+    position: absolute;
+    width: 24px;
+    fill: #1f387e;
+    z-index: 9;
+    transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  
+  .animated-button .arr-1 {
+    right: 16px;
+  }
+  
+  .animated-button .arr-2 {
+    left: -25%;
+  }
+  
+  .animated-button .circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    background-color: #c5e5e4;
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  
+  .animated-button .text {
+    position: relative;
+    z-index: 1;
+    transform: translateX(-12px);
+    transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  
+  .animated-button:hover {
+    box-shadow: 0 0 0 12px transparent;
+    color: #212121;
+    border-radius: 12px;
+  }
+  
+  .animated-button:hover .arr-1 {
+    right: -25%;
+  }
+  
+  .animated-button:hover .arr-2 {
+    left: 16px;
+  }
+  
+  .animated-button:hover .text {
+    transform: translateX(12px);
+  }
+  
+  .animated-button:hover svg {
+    fill: #1f387e;
+  }
+  
+  .animated-button:active {
+    scale: 0.95;
+    box-shadow: 0 0 0 4px greenyellow;
+  }
+  
+  .animated-button:hover .circle {
+    width: 220px;
+    height: 220px;
+    opacity: 1;
+  }
+  

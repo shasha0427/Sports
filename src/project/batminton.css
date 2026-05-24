@@ -1,0 +1,221 @@
+.batminton {
+    width: 100%;
+    height: 70vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    position: relative; 
+    transition: transform 0.3s, box-shadow 0.3s;
+    gap: 30px;
+
+}
+.bat-crd1, .bat-crd2, .bat-crd3 {
+    width: 350px;
+    height: 450px;
+    border: 1px solid;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative; 
+    transition: transform 0.5s ease, box-shadow 0.3s ease; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: rgba(29, 80, 79, 0.8);
+    /* z-index: -1; */
+}
+.batminton__title{
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 15px; 
+    margin-top: 20px;
+}
+.batminton__title{
+    color: rgb(255, 132, 0);
+}
+.bat-crd1 {
+    animation: first 2s ease-in-out alternate-reverse;
+}
+.bat-crd2 {
+    animation: sec 2s ease-in-out alternate-reverse;
+}
+.bat-crd3 {
+    animation: thr 2s ease-in-out alternate-reverse;
+}
+ 
+ 
+#img-china, #img-nbc, #img-pbl {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+}
+
+#img-china:hover, #img-nbc:hover, #img-pbl:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+@keyframes first {
+    0% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(-200px);
+         opacity: 0.1;
+    }
+    
+}
+@keyframes sec {
+    0% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(10px);
+        opacity: 0.1;
+    }
+}
+@keyframes thr {
+    0% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(200px);
+        opacity: 0.1;
+    }
+}
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 132, 0);
+    font-size: 50px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    pointer-events: none;  
+}
+.bat-crd1:hover .overlay-text,
+.bat-crd2:hover .overlay-text,
+.bat-crd3:hover .overlay-text {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+.bat-crd1:hover img,
+.bat-crd2:hover img,
+.bat-crd3:hover img {
+    filter: brightness(70%);
+    opacity: 0.4;
+}
+.badminton {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f0f8ff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.badminton h1 {
+    font-size: 2.5rem;
+    color: #0073e6;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.badminton p {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.badminton h2 {
+    font-size: 1.8rem;
+    color: #00509e;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.badminton ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.badminton ul li {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.badminton ul li:hover {
+    color: #0073e6;
+    cursor: pointer;
+    transform: translateX(5px);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+
+
+.bat-crd1{ 
+    border-radius: 20px;
+    background: #f5f5f5;
+    border: 2px solid #c3c6ce;
+    transition: 0.5s ease-out;
+    overflow: none; 
+}
+.bat-crd2{ 
+border-radius: 20px;
+background: #f5f5f5;
+border: 2px solid #c3c6ce;
+transition: 0.5s ease-out;
+overflow: none; 
+}
+.bat-crd3{ 
+border-radius: 20px;
+background: #f5f5f5;
+border: 2px solid #c3c6ce;
+transition: 0.5s ease-out;
+overflow: none; 
+}
+.card-button {
+transform: translate(-50%, 125%);
+width: 60%;
+border-radius: 1rem;
+border: none;
+background-color: #0a1a26;
+color: #fff;
+font-size: 1rem;
+padding: .5rem 1rem;
+position: absolute;
+left: 50%;
+bottom: 0;
+opacity: 0;
+transition: 0.3s ease-out;
+}
+.bat-crd1:hover {
+border-color: #0a1a26;
+box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+.bat-crd2:hover {
+border-color: #0a1a26;
+box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+.bat-crd3:hover {
+border-color: #0a1a26;
+box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+.bat-crd1:hover .card-button {
+transform: translate(-50%, 1%);
+opacity: 1;
+}
+.bat-crd2:hover .card-button {
+transform: translate(-50%, 1%);
+opacity: 1;
+}
+.bat-crd3:hover .card-button {
+transform: translate(-50%, 1%);
+opacity: 1;
+}

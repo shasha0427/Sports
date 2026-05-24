@@ -1,0 +1,38 @@
+.pl-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f4f6f7;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pl-title {
+    font-size: 2.4rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-weight: 600;
+  }
+  
+  .pl-paragraph {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+  
+  .pl-paragraph:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); 
+    transform: scale(1.02); 
+  }
+  
+  .pl-paragraph p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #34495e;
+  }
+  

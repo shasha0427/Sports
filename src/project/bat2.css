@@ -1,0 +1,55 @@
+.india {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .india__title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .india__title:hover {
+    color: #ff6600;
+    transform: scale(1.05);
+  }
+ 
+  .india__intro {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 30px;
+  }
+  
+ 
+  .india__section {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .india__section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+ 
+  .india__section-title {
+    font-size: 1.8rem;
+    color: #1a73e8;
+    margin-bottom: 10px;
+  }
+ 
+  .india__text {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.8;
+  }
+  
